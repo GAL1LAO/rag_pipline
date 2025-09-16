@@ -1,0 +1,19 @@
+SAP Integration Suite is an integration platform-as-a-service (iPaaS) that helps you quickly integrate on-premise and cloud-based processes, services, applications, events, and data. Accelerate innovation, automate more processes, and realize a faster time to value. 
+
+1 Build and innovate processes flexibly with API-led integration 
+
+2 Respond faster to change with real-time processing 
+
+3 Integrate applications across diverse application landscapes and ecosystems On premise, in the cloud, or across hybrid landscapes 
+
+4 Streamline any-to-any, SAP, and third-party integrations 
+
+5 Take a systematic approach to solving integration challenges 
+
+6 Create connected digital experiences for customers, partners, and employees 
+
+7 Reduce complexity with AI-powered capabilities Empower integration experts and business users to take action
+
+8 Quickly connect and create seamless transactions with trading partners 
+
+9 Deploy with trust and security through a cloud-native environment Run mission critical processes across SAP and non-SAP applications
